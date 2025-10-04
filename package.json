@@ -1,0 +1,18 @@
+{
+  "name": "moviebot",
+  "version": "1.0.0",
+  "description": "MovieBot - A MERN stack app for movie suggestions, recommendations, and reviews",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"pnpm --prefix server start\" \"pnpm --prefix client dev\"",
+    "install:all": "pnpm install && pnpm --prefix server install && pnpm --prefix client install",
+    "client": "pnpm --prefix client dev",
+    "server": "pnpm --prefix server start"
+  },
+  "keywords": ["moviebot", "movies", "mern", "react", "express", "mongodb"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
